@@ -2,6 +2,11 @@
 
 Personal Android smart alarm. Set a wake time, press Start, put the phone down.
 
+<p align="center">
+  <img src="docs/demo.gif" alt="SleepApp walkthrough: set a wake time, sleep, sunrise light, smart alarm, summary" width="320" />
+</p>
+<p align="center"><sub>Simulated walkthrough (mockup, sample data)</sub></p>
+
 - **Light**: from 30 min before the wake time the screen ramps from black to full white.
 - **Vibration + sound**: start once OpenSleep's sleep staging says you're out of deep sleep
   (light, REM or awake), and at the latest 10 min before the wake time, so they're at full
