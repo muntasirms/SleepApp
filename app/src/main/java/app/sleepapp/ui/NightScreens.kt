@@ -101,7 +101,7 @@ fun NightDetailScreen(n: NightRecord, onBack: () -> Unit, onDelete: () -> Unit) 
             Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(12.dp).background(StageColors.getValue(t), RoundedCornerShape(3.dp)))
                 Spacer(Modifier.width(10.dp))
-                Text(t.name.lowercase().replaceFirstChar { it.uppercase() }, Modifier.weight(1f))
+                Text(if (t == SleepStageType.REM) "REM" else t.name.lowercase().replaceFirstChar { it.uppercase() }, Modifier.weight(1f))
                 Text(hm(n.minutesIn(t)))
             }
         }
